@@ -4,6 +4,6 @@ An index of my coding exercises and practice assignments built while learning we
 
 ## HTML Foundations
 
-- [x] [01 - HTML Boilerplate](./01-html-boilerplate/index.html)
-- [x] [02 - Plain Blog Article](./02-plain-blog-article/index.html)
+- [x] [01 - HTML Boilerplate](./HTML-foundations//01-html-boilerplate/index.html)
+- [x] [02 - Plain Blog Article](./HTML-foundations//02-plain-blog-article/index.html)
 
